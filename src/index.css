@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  font-family: monospace;
+  color: aqua;
+  user-select: none;
+}
+body {
+  background: #000;
+}
