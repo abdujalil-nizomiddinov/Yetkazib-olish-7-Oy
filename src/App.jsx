@@ -81,11 +81,11 @@ function Main() {
         {/* |------------------------------------------------------------------------------------------| */}
         <div className="flex flex-col gap-4 min-w-[300px] bg-black text-aqua p-4 rounded-xl border transition-all duration-200 ease-in-out hover:shadow-[inset_0px_0px_8px_aqua] hover:translate-y-[-8px]">
           <h2 className="text-xl font-bold mb-2 border-1 px-5 py-2 cursor-text rounded-lg transition-all duration-200 ease-out hover:shadow-[inset_0px_0px_8px_aqua]">
-            7_Oy 2_Darslik Vazifasi !!!
+            Counter Project 🔥 !!!
           </h2>
           <div className="flex items-center justify-center gap-4">
             <a
-              href="https://github.com/abdujalil-nizomiddinov/7Oy-1Dars"
+              href="https://github.com/abdujalil-nizomiddinov/Counter-Project"
               target="_blank"
               rel="noopener noreferrer"
               className="outline-none focus-visible:shadow-[0px_0px_8px_aqua] rounded-lg"
@@ -95,7 +95,7 @@ function Main() {
               </span>
             </a>
             <a
-              href="https://7-oy-1-dars-gamma.vercel.app/"
+              href="https://counter-project-x2j7.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="outline-none focus-visible:shadow-[0px_0px_8px_aqua] rounded-lg"
