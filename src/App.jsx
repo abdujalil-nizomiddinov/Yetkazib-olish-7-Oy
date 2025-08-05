@@ -3,6 +3,9 @@ import { FaGithub } from "react-icons/fa";
 import { TbBrandVercelFilled } from "react-icons/tb";
 
 function App() {
+  alert(
+    "Bu Saytda '🔥' Qo'shilmagan Loyiha Bu Vazifalar, '🔥' Qo'shilgan Loyihalar Bu Oddiy Loyiha !!!"
+  );
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
