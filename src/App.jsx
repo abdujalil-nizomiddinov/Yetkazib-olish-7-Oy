@@ -98,7 +98,7 @@ function Main() {
               </span>
             </a>
             <a
-              href="https://counter-project-x2j7.vercel.app/"
+              href="https://counter-project-w9w6-git-main-abdujalil-nizomiddinovs-projects.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="outline-none focus-visible:shadow-[0px_0px_8px_aqua] rounded-lg"
